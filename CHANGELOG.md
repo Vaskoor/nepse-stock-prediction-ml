@@ -1,18 +1,18 @@
 # Changelog
 
-All notable changes to this project will be documented in this file.
-
-## [Unreleased]
+## Unreleased — May 2026
 
 ### Added
-- Initial project setup
-- Core functionality implementation
-- Database schema and migrations
-- CI/CD pipeline configuration
+- `nepse_ml` package: data loading, features, models, walk-forward backtest
+- CLI report generator
+- Tests for features, models and alignment
+- README rewritten around the walk-forward methodology
 
 ### Changed
-- README documentation updates
-- Dependency version updates
+- Training logic migrated from the single script into the package
+- README rewritten as a plain professional reference
 
-### Fixed
-- Minor bug fixes and improvements
+## 2026-06-09
+
+### Added
+- Initial release: Streamlit demo, training script, metrics reports
