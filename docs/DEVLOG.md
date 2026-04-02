@@ -1,5 +1,9 @@
 # Development Log
 
+## 2026-04-02
+
+- fix: RSI guards zero average loss
+
 ## 2026-02-25
 
 - feat: aligned feature matrix builder
