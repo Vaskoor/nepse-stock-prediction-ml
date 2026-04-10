@@ -1,5 +1,9 @@
 # Development Log
 
+## 2026-04-10
+
+- fix: gaussian solver handles singular columns
+
 ## 2026-04-02
 
 - fix: RSI guards zero average loss
