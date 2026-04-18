@@ -1,5 +1,9 @@
 # Development Log
 
+## 2026-04-18
+
+- fix: loader sorts rows by date
+
 ## 2026-04-10
 
 - fix: gaussian solver handles singular columns
