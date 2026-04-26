@@ -1,5 +1,9 @@
 # Development Log
 
+## 2026-04-26
+
+- feat: backtest reports last five windows
+
 ## 2026-04-18
 
 - fix: loader sorts rows by date
