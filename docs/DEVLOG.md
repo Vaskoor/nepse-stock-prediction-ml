@@ -1,5 +1,9 @@
 # Development Log
 
+## 2026-05-04
+
+- fix: build_xy drops the burn-in window
+
 ## 2026-04-26
 
 - feat: backtest reports last five windows
