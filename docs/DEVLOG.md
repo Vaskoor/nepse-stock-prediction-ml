@@ -1,5 +1,9 @@
 # Development Log
 
+## 2026-05-12
+
+- docs: README running instructions
+
 ## 2026-05-04
 
 - fix: build_xy drops the burn-in window
