@@ -1,5 +1,9 @@
 # Development Log
 
+## 2026-05-29
+
+- chore: sigmoid clamps extreme inputs
+
 ## 2026-05-20
 
 - docs: changelog finalized
